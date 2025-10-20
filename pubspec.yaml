@@ -1,0 +1,32 @@
+name: buses_uai
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Ok para Dart 3+, compatible con super-parameters
+
+dependencies:
+  cloud_firestore: ^5.4.0
+  firebase_auth: ^5.3.0
+  firebase_core: ^3.6.0
+  firebase_database: ^11.1.0
+  flutter:
+    sdk: flutter
+  flutter_polyline_points: ^2.1.0
+  flutter_svg: ^2.2.1
+  geolocator: ^13.0.1
+  google_maps_flutter: ^2.9.0
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_lints: ^4.0.0 # Actualizado
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/ # Declara carpeta completa (incluye banner.jpg, bus1.jpg, bus_stop.jpg si está ahí)
+    # - assets/bus_stop.svg  # Descomenta si está fuera de /images/ y es .svg

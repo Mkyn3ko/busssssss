@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "962219964167",
+    "firebase_url": "https://buses-uai-2c3bd-default-rtdb.firebaseio.com",
+    "project_id": "buses-uai-2c3bd",
+    "storage_bucket": "buses-uai-2c3bd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:962219964167:android:850e88fe02f1964d5677a2",
+        "android_client_info": {
+          "package_name": "com.example.buses_uai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7yO8UD4r52tkBeqT25rmpvClMKXIYRWQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
